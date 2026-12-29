@@ -4,16 +4,16 @@ import { Button } from "@/components/ui/button";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-[#eaded8] bg-[#fffaf7]/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-bg/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 md:px-8 lg:px-10">
         <Link
           href="/"
-          className="flex min-w-0 items-center gap-2 text-sm font-semibold"
+          className="flex min-w-0 items-center gap-2.5 text-sm font-semibold"
         >
-          <span className="grid size-9 shrink-0 place-items-center rounded-full bg-[#bd5b47] text-white">
-            <Heart size={17} fill="currentColor" />
+          <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand text-white shadow-sm shadow-brand/25">
+            <Heart size={16} fill="currentColor" />
           </span>
-          <span className="truncate">Wedding Card</span>
+          <span className="truncate tracking-tight">My Journey, Our Invitation</span>
         </Link>
 
         <div className="flex shrink-0 items-center gap-2">
