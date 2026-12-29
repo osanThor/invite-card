@@ -1,4 +1,4 @@
-# Wedding Card Design
+# Card Design
 
 사용자가 소셜 로그인 후 웹 에디터에서 직접 모바일 청첩장을 만들고 공유하는 웹앱입니다.
 
