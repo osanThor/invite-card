@@ -112,6 +112,9 @@ yarn format       # Prettier
 ## 코드 컨벤션
 
 - 컴포넌트: `src/components/` 하위, 기능별 하위 폴더로 분류
-- 색상 팔레트: `#bd5b47` (포인트 레드), `#746965` (텍스트 서브), `#eaded8` (보더), `#6f8978` (그린 아이콘)
+- 색상 팔레트: `src/app/globals.css`의 `@theme` 토큰이 기준. hex를 하드코딩하지 말고 `bg-brand`, `text-muted`, `border-line` 같은 토큰 유틸리티 사용
+  - 포인트: `brand` `#5d7b66` (그린), `brand-strong` `#455e4d` (hover), `brand-soft` `#eef2ed` (연한 배경), `blush` `#d9a7a0` (보조 핑크)
+  - 텍스트: `ink` `#23201d` (기본), `muted` `#7b736b` (서브)
+  - 배경·보더: `bg` `#f8f6f1` (페이지), `surface` `#ffffff` (카드), `cream` `#f1ede4` (보조 배경), `line` `#e7e2d8` (보더)
 - 서버 컴포넌트 기본, 클라이언트 상호작용 필요 시 `"use client"` 추가
 - Tailwind 4 사용 (`@tailwindcss/postcss`)
