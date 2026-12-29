@@ -44,16 +44,19 @@ body {
   letter-spacing: -0.01em;
 }
 
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
+/* 레이어 밖에 두면 text-white, text-sm 같은 유틸리티보다 우선 적용된다 */
+@layer base {
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
 
-a {
-  color: inherit;
-  text-decoration: none;
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 ::selection {
